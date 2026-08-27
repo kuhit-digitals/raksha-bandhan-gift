@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="A special Raksha Bandhan digital gift made with love."
+    >
+
+    <title>A Gift For You ❤️ | Raksha Bandhan</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="rb-animation-layer" aria-hidden="true"></div>
+
+    <main>
+
+
+        <section
+            id="welcome-screen"
+            class="screen active"
+            aria-labelledby="welcome-title"
+        >
+
+            <div class="content">
+
+                <span class="eyebrow">
+                    आपके लिए एक छोटी सी चीज़ ❤️
+                </span>
+
+                <h1 id="welcome-title">
+                    Happy Raksha Bandhan
+                    <span aria-hidden="true">❤️</span>
+                </h1>
+
+                <p class="intro">
+                    मैंने अपनी बहनों के लिए कुछ खास बनाया है। अपना नाम लिखिए और अपना तोहफ़ा खोलिए।
+                </p>
+
+                <form id="name-form">
+
+                    <div class="input-group">
+
+                        <label for="sister-name">
+                            Enter your first name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="sister-name"
+                            name="sister-name"
+                            placeholder="Your name..."
+                            autocomplete="given-name"
+                            maxlength="30"
+                            required
+                        >
+
+                        <span
+                            id="input-error"
+                            class="error-message"
+                            role="alert"
+                        ></span>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="primary-button"
+                    >
+                        Open Your Gift
+                        <span aria-hidden="true">→</span>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+
+        <section
+            id="gift-screen"
+            class="screen"
+            aria-labelledby="greeting"
+            hidden
+        >
+
+            <div class="content">
+
+                <span class="eyebrow">
+                    THIS ONE IS JUST FOR YOU
+                </span>
+
+                <h2 id="greeting">
+                    Happy Rakshabandhan,
+                    <span id="name-display"></span>
+                    Didi!
+                    <span aria-hidden="true">❤️</span>
+                </h2>
+
+                <p class="intro">
+                    There's a little gift waiting for you.
+                </p>
+
+
+                <!-- Gift -->
+
+                <div class="gift-area">
+
+                    <button
+                        id="gift-box"
+                        class="gift"
+                        type="button"
+                        aria-label="Open your gift"
+                        aria-expanded="false"
+                    >
+
+                        <span class="gift-lid"></span>
+
+                        <span class="gift-body"></span>
+
+                        <span class="gift-ribbon vertical"></span>
+
+                        <span class="gift-ribbon horizontal"></span>
+
+                    </button>
+
+                    <p class="gift-hint">
+                        Tap the gift to open it
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section
+            id="letter-screen"
+            class="screen"
+            aria-labelledby="letter-title"
+            hidden
+        >
+
+            <article class="letter-card">
+
+                <div class="letter-header">
+
+                    <span class="letter-label">
+                        RAKSHA BANDHAN 2026
+                    </span>
+
+                    <h2 id="letter-title">
+                        Dear
+                        <span id="letter-name"></span>
+                        Didi,
+                    </h2>
+
+                </div>
+
+
+                <div class="letter-content">
+
+                    <p>
+                       इस रक्षाबंधन पर मैं आपको कुछ थोड़ा अलग देना चाहता था।
+                    </p>
+
+                    <p>
+                        शायद मेरे पास आपको देने के लिए कोई बहुत बड़ा तोहफ़ा नहीं है, लेकिन मैं अपने हाथों से आपके लिए कुछ बनाना चाहता था — कुछ ऐसा, जिसे देखकर मैं इस रक्षाबंधन को हमेशा याद रख सकूँ। ❤️
+                    </p>
+
+                    <p>
+                        मेरी ज़िंदगी का हिस्सा बनने और हमेशा अपना प्यार, साथ और आशीर्वाद देने के लिए आपका बहुत-बहुत धन्यवाद।
+
+अपने आने वाले जीवन में भी आपका आशीर्वाद हमेशा बना रहे, इसी कामना के साथ मैं यह लिख रहा हूँ। मेरी ओर से आपको रक्षाबंधन की ढेर सारी शुभकामनाएँ।
+
+भगवान हमारे इस रिश्ते को हमेशा ऐसा ही बनाए रखें।
+                    </p>
+
+                    <p>
+                        Happy Raksha Bandhan, Didi.
+                        ❤️
+                    </p>
+
+                </div>
+
+
+                <div class="letter-footer">
+
+                    <p>
+                        Made with love,
+                    </p>
+
+                    <strong>
+                        Harshit
+                    </strong>
+
+                </div>
+
+            </article>
+
+
+            <button
+                id="restart-button"
+                class="secondary-button"
+                type="button"
+            >
+                Make Another Gift
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
